@@ -5,7 +5,7 @@
  * @author      A.Tselegidis <alextselegidis@gmail.com>
  * @copyright   Copyright (c) Alex Tselegidis
  * @license     https://opensource.org/licenses/GPL-3.0 - GPLv3
- * @link        https://easyappointments.org
+ * @link        https://groomerflow.app
  * @since       v1.5.0
  * ---------------------------------------------------------------------------- */
 
@@ -35,7 +35,7 @@ body {
     overflow: auto;
     height: auto;
     padding: 20px 15px;
-    background: #429a82;
+    background: #7c5cfc;
 }
 
 #book-appointment-wizard #company-name {
@@ -54,8 +54,8 @@ body {
     }
 
     .display-booking-selection {
-        color: #225d4d;
-        border-right-color: #225d4d !important;
+        color: #f8f5ff;
+        border-right-color: rgba(255, 255, 255, 0.45) !important;
         font-size: 60%;
         font-weight: normal;
     }
@@ -94,7 +94,7 @@ body {
     font-weight: lighter;
     text-align: center;
     margin-bottom: 30px;
-    color: #666;
+    color: #514779;
 }
 
 #book-appointment-wizard .frame-container .frame-content {
@@ -131,7 +131,7 @@ body {
     height: 35px;
     width: 35px;
     float: left;
-    background: #225d4d;
+    background: #5c3ee5;
     padding: 8px;
     margin-right: 12px;
     margin-top: 6px;
@@ -147,7 +147,7 @@ body {
     font-size: 12px;
     display: block;
     text-align: center;
-    color: #0bb98d;
+    color: #efeaff;
     transition: all 0.3s linear;
     cursor: default;
 }
@@ -164,7 +164,7 @@ body {
 }
 
 #book-appointment-wizard .active-step strong {
-    color: #429a82;
+    color: #7c5cfc;
     font-size: 21px;
 }
 

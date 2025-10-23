@@ -1,17 +1,15 @@
-# Contributing
+# Contributing to GroomerFlow
 
-When contributing to this repository, please first discuss the change you wish to make via issue, email, or any other 
-method with the owner of this repository before making a change. 
+Thanks for helping us shape GroomerFlow for grooming salons.
 
-Please note we have a code of conduct, please follow it in all your interactions with the project.
+## Getting Started
+1. Fork the repository and create a feature branch.
+2. Run `npm install`, `composer install`, and `npm start` for local asset builds.
+3. Keep your changes focused; separate unrelated fixes.
 
-## Pull Request Process
+## Pull Request Checklist
+- [ ] Update or add tests when you change behaviour.
+- [ ] Run the PHP and JS linters (`composer test`, `npm run lint`).
+- [ ] Describe the grooming pain-point you are solving in the PR body.
 
-1. Ensure any install or build dependencies are removed before the end of the layer when doing a build.
-2. Ensure that your changes comply with the project's coding guidelines and that it's sufficiently documented. 
-3. Update the README.md with details of changes to the interface, this includes new environment variables, exposed 
-   ports, useful file locations and container parameters.
-4. Target the develop branch for your Pull Requests as this is were new changes are introduced. 
-4. After being successfully reviewed pull requests will be merged to develop branch and will finally be included in an 
-   upcoming release. 
-
+Questions? Email [support@groomerflow.app](mailto:support@groomerflow.app).

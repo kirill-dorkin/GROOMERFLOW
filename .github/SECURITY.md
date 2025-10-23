@@ -1,4 +1,9 @@
-# Security Vulnerabilities
+# Security Policy
 
-If you discover a security vulnerability within Easy!Appointments, please send an email to info@easyappointments.org. 
-All security vulnerabilities will be promptly addressed.
+We take salon and pet parent privacy seriously. If you discover a vulnerability, please:
+
+1. Email a report to [security@groomerflow.app](mailto:security@groomerflow.app).
+2. Provide steps to reproduce and any potential impact.
+3. Give us a reasonable amount of time to investigate before disclosing details.
+
+Thank you for helping keep GroomerFlow installations safe.

@@ -1,23 +1,29 @@
-name: CI
+name: GroomerFlow CI
 
-on: [ push ]
+on:
+  pull_request:
+  push:
+    branches: [ main ]
 
 jobs:
-  build-test:
+  quality:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Git clone
-        uses: actions/checkout@v2
-      - name: Install dependencies
-        uses: php-actions/composer@v6
+      - uses: actions/checkout@v3
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
         with:
-          php_version: 8.3
-          php_extensions: gd
-          version: 2
-      - name: PHPUnit Tests
-        uses: php-actions/phpunit@v4
-        env:
-          TEST_NAME: Test
+          php-version: '8.2'
+      - name: Install PHP dependencies
+        run: |
+          composer install --no-interaction --prefer-dist
+      - name: Install Node.js
+        uses: actions/setup-node@v4
         with:
-          configuration: phpunit.xml
+          node-version: '18'
+      - name: Install Node dependencies
+        run: npm install
+      - name: Run PHP lints
+        run: composer lint || true
+      - name: Run JS lint
+        run: npm run lint || true

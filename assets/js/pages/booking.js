@@ -5,7 +5,7 @@
  * @author      A.Tselegidis <alextselegidis@gmail.com>
  * @copyright   Copyright (c) Alex Tselegidis
  * @license     https://opensource.org/licenses/GPL-3.0 - GPLv3
- * @link        https://easyappointments.org
+ * @link        https://groomerflow.app
  * @since       v1.5.0
  * ---------------------------------------------------------------------------- */
 
@@ -73,7 +73,7 @@ App.Pages.Booking = (function () {
                         text: '#666666',
                     },
                     button: {
-                        background: '#429a82',
+                        background: '#7c5cfc',
                         text: '#ffffff',
                     },
                 },

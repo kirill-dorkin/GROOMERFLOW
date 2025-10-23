@@ -1,21 +1,21 @@
 openapi: 3.0.3
 info:
-  title: Easy!Appointments API
+  title: GroomerFlow API
   version: 1.0.0
-  description: These are the OpenAPI specs that describe the REST API of Easy!Appointments.
-  termsOfService: https://easyappointments.org/terms-and-conditions
+  description: REST API specification for the GroomerFlow grooming salon scheduler.
+  termsOfService: https://groomerflow.app/terms
   contact:
-    name: Easy!Appointments
-    url: https://easyappointments.org
-    email: info@easyappointments.org
+    name: GroomerFlow Team
+    url: https://groomerflow.app
+    email: support@groomerflow.app
   license:
     name: GPL-3.0
     url: https://www.gnu.org/licenses/gpl-3.0.en.html
 externalDocs:
-  description: Find out more about Easy!Appointments
-  url: https://easyappointments.org/docs.html
+  description: Learn more about GroomerFlow
+  url: https://groomerflow.app/docs
 servers:
-  - url: https://demo.easyappointments.org/index.php/api/v1/
+  - url: https://demo.groomerflow.app/index.php/api/v1/
   - url: http://localhost/index.php/api/v1/
 tags:
   - name: admins

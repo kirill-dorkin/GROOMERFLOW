@@ -1,111 +1,65 @@
-<h1 align="center">
-    <br>
-    <a href="https://easyappointments.org">
-        <img src="https://raw.githubusercontent.com/alextselegidis/easyappointments/develop/logo.png" alt="Easy!Appointments" width="150">
-    </a>
-    <br>
-    Easy!Appointments
-    <br>
-</h1>
+# GroomerFlow (Beta)
 
-<br>
+GroomerFlow is an open-source scheduling workspace tailored for grooming salons. It helps teams prevent double bookings, keep pet parent profiles organised, send automated email updates, and stay in sync with Google Calendar – all without leaving their own infrastructure.
 
-<h4 align="center">
-    A powerful Open Source Appointment Scheduler that can be installed on your server. 
-</h4>
+![GroomerFlow booking flow](screenshot.png)
 
-<p align="center">
-  <img alt="GitHub" src="https://img.shields.io/github/license/alextselegidis/easyappointments?style=for-the-badge">
-  <img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/alextselegidis/easyappointments?style=for-the-badge">
-  <img alt="GitHub All Releases" src="https://img.shields.io/github/downloads/alextselegidis/easyappointments/total?style=for-the-badge">
-  <a href="https://discord.com/invite/UeeSkaw">
-    <img alt="Chat On Discord" src="https://img.shields.io/badge/chat-on%20discord-7289da?style=for-the-badge&logo=discord&logoColor=white">
-  </a>
-</p>
+## Why grooming salons use GroomerFlow
 
-<p align="center">
-  <a href="#about">About</a> •
-  <a href="#features">Features</a> •
-  <a href="#setup">Setup</a> •
-  <a href="#installation">Installation</a> •
-  <a href="#license">License</a>
-</p>
+- **Salon-friendly calendar.** Drag & drop grooming visits, block out downtime, and colour-code packages for every groomer.
+- **Pet parent CRM.** Store care notes, allergy alerts, and visit history so every grooming session feels personal.
+- **Always-on online booking.** Offer a mobile-friendly booking wizard that works 24/7 and respects salon rules.
+- **Built-in reminders.** Reduce no-shows with automated confirmation and update emails.
+- **Google Calendar sync.** Keep the whole team in lockstep across devices.
+- **Self-hosted & extensible.** Run GroomerFlow on your own stack and customise it for your workflows.
 
-![screenshot](screenshot.png)
-
-## About
-
-**Easy!Appointments** is a highly customizable web application that allows customers to book appointments with you 
-via a sophisticated web interface. Moreover, it provides the ability to sync your data with Google Calendar so you can 
-use them with other services. It is an open source project that you can download and install **even for commercial use**. 
-Easy!Appointments will run smoothly with your existing website as it can be installed in a single folder of the 
-server and of course share an existing database.
-
-## Features
-
-The application is designed to be flexible enough so that it can handle any enterprise work flow. 
-
-* Customers and appointments management.
-* Services and providers organization.
-* Working plan and booking rules.
-* Google Calendar synchronization.
-* Email notifications system.
-* Self hosted installation.
-* Translated user interface.
-* User community support. 
-
-## Setup
-
-To clone and run this application, you'll need [Git](https://git-scm.com), [Node.js](https://nodejs.org/en/download/) (which comes with [npm](http://npmjs.com)) and [Composer](https://getcomposer.org) installed on your computer. From your command line:
+## Quick start
 
 ```bash
 # Clone this repository
-$ git clone https://github.com/alextselegidis/easyappointments.git
+git clone https://github.com/alextselegidis/easyappointments.git groomerflow
 
-# Go into the repository
-$ cd easyappointments
+# Enter the project directory
+cd groomerflow
 
-# Install dependencies
-$ npm install && composer install
+# Install PHP & front-end dependencies
+npm install
+composer install
 
-# Start the file watcher
-$ npm start
+# Start asset watcher for development
+npm start
 ```
 
-Note: If you're using Linux Bash for Windows, [see this guide](https://www.howtogeek.com/261575/how-to-run-graphical-linux-desktop-applications-from-windows-10s-bash-shell/) or use `node` from the command prompt.
+## Installation checklist
 
-You can build the files by running `npm run build`. This command will bundle everything to a `build` directory.
+1. Ensure your server has Apache or Nginx, PHP 8.2+, and MySQL (or MariaDB).
+2. Copy the project code wherever you host web applications.
+3. Make the `storage` directory writable by the web server user.
+4. Duplicate `config-sample.php` as `config.php` and update the database credentials and `BASE_URL`.
+5. Open `http://<your-domain>/index.php/installation` and follow the setup wizard.
+6. Complete the onboarding form to seed the demo salon, then log in to the salon console.
 
-## Installation
+_Tip:_ use the Docker compose stack provided in `/docker` for local development with PHP-FPM, MySQL, Mailpit, and a ready-to-use Nginx config.
 
-You will need to perform the following steps to install the application on your server:
+## Branding & data
 
-* Make sure that your server has Apache/Nginx, PHP (8.2+) and MySQL installed.
-* Create a new database (or use an existing one).
-* Copy the "easyappointments" source folder on your server.
-* Make sure that the "storage" directory is writable.
-* Rename the "config-sample.php" file to "config.php" and update its contents based on your environment.
-* Open the browser on the Easy!Appointments URL and follow the installation guide.
+- Default demo content now seeds a grooming salon, sample groomer, and grooming service.
+- New GroomerFlow logo assets live in `assets/img`.
+- English UI copy is tuned for grooming terminology (groomers, pet parents, visits).
 
-That's it! You can now use Easy!Appointments at your will.
+## Support during beta
 
-You will find the latest release at [easyappointments.org](https://easyappointments.org).
-If you have problems installing or configuring the application visit the
-[official support group](https://groups.google.com/forum/#!forum/easy-appointments).
-You can also report problems on the [issues page](https://github.com/alextselegidis/easyappointments/issues)
-and help the development progress.
+- 💬 Email: [support@groomerflow.app](mailto:support@groomerflow.app)
+- 🐛 Issues: please use the GitHub issues page of this repository.
+- 📚 Documentation: start with the guides in `/docs`.
 
-## License 
+We are actively refining GroomerFlow for grooming salons. Please share feedback so we can prioritise the right improvements.
 
-Code Licensed Under [GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) | Content Under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+## License
+
+Code is distributed under the [GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
 ---
 
-Website [alextselegidis.com](https://alextselegidis.com) &nbsp;&middot;&nbsp;
-GitHub [alextselegidis](https://github.com/alextselegidis) &nbsp;&middot;&nbsp;
-Twitter [@alextselegidis](https://twitter.com/AlexTselegidis)
+_Originally forked from Easy!Appointments. Reimagined for grooming salons with ❤️._
 
-###### More Projects On Github
-###### ⇾ [Plainpad &middot; Self Hosted Note Taking App](https://github.com/alextselegidis/plainpad)
-###### ⇾ [Questionful &middot; Web Questionnaires Made Easy](https://github.com/alextselegidis/questionful)
-###### ⇾ [Integravy &middot; Service Orchestration At Your Fingertips](https://github.com/alextselegidis/integravy)

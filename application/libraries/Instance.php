@@ -7,7 +7,7 @@
  * @author      A.Tselegidis <alextselegidis@gmail.com>
  * @copyright   Copyright (c) Alex Tselegidis
  * @license     https://opensource.org/licenses/GPL-3.0 - GPLv3
- * @link        https://easyappointments.org
+ * @link        https://groomerflow.app
  * @since       v1.4.0
  * ---------------------------------------------------------------------------- */
 
@@ -89,9 +89,10 @@ class Instance
         // Settings
 
         setting([
-            'company_name' => 'Company Name',
-            'company_email' => 'info@example.org',
-            'company_link' => 'https://example.org',
+            'company_name' => 'GroomerFlow Demo Salon',
+            'company_email' => 'hello@groomerflow.app',
+            'company_link' => 'https://groomerflow.app',
+            'company_color' => '#7c5cfc',
         ]);
 
         // Admin
@@ -99,10 +100,10 @@ class Instance
         $password = 'administrator';
 
         $this->CI->admins_model->save([
-            'first_name' => 'John',
-            'last_name' => 'Doe',
-            'email' => 'john@example.org',
-            'phone_number' => '+10000000000',
+            'first_name' => 'Maya',
+            'last_name' => 'Rivera',
+            'email' => 'maya@groomerflow.app',
+            'phone_number' => '+12125550123',
             'settings' => [
                 'username' => 'administrator',
                 'password' => $password,
@@ -114,24 +115,24 @@ class Instance
         // Service
 
         $service_id = $this->CI->services_model->save([
-            'name' => 'Service',
-            'duration' => '30',
-            'price' => '0',
-            'currency' => '',
-            'availabilities_type' => 'flexible',
+            'name' => 'Full Groom - Small Dog',
+            'duration' => '90',
+            'price' => '85',
+            'currency' => 'USD',
+            'availabilities_type' => AVAILABILITIES_TYPE_FIXED,
             'attendants_number' => '1',
         ]);
 
         // Provider
 
         $this->CI->providers_model->save([
-            'first_name' => 'Jane',
-            'last_name' => 'Doe',
-            'email' => 'jane@example.org',
-            'phone_number' => '+10000000000',
+            'first_name' => 'Jess',
+            'last_name' => 'Nguyen',
+            'email' => 'jess@groomerflow.app',
+            'phone_number' => '+12125559876',
             'services' => [$service_id],
             'settings' => [
-                'username' => 'janedoe',
+                'username' => 'jessgrooms',
                 'password' => random_string(),
                 'working_plan' => setting('company_working_plan'),
                 'working_plan_exceptions' => '{}',
@@ -146,10 +147,10 @@ class Instance
         // Customer
 
         $this->CI->customers_model->save([
-            'first_name' => 'James',
-            'last_name' => 'Doe',
-            'email' => 'james@example.org',
-            'phone_number' => '+10000000000',
+            'first_name' => 'Alexis',
+            'last_name' => 'Carter',
+            'email' => 'alexis@example.org',
+            'phone_number' => '+12125550001',
         ]);
 
         return $password;

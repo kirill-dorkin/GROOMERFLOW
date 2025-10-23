@@ -7,7 +7,7 @@
  * @author      A.Tselegidis <alextselegidis@gmail.com>
  * @copyright   Copyright (c) Alex Tselegidis
  * @license     https://opensource.org/licenses/GPL-3.0 - GPLv3
- * @link        https://easyappointments.org
+ * @link        https://groomerflow.app
  * @since       v1.0.0
  * ---------------------------------------------------------------------------- */
 
@@ -67,7 +67,7 @@ class Google_sync
 
         $this->client = new Google_Client();
         $this->client->setHttpClient($http);
-        $this->client->setApplicationName('Easy!Appointments');
+        $this->client->setApplicationName('GroomerFlow');
         $this->client->setClientId(config('google_client_id'));
         $this->client->setClientSecret(config('google_client_secret'));
         $this->client->setRedirectUri(site_url('google/oauth_callback'));

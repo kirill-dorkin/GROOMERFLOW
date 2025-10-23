@@ -8,13 +8,13 @@
  * @author      A.Tselegidis <info@alextselegidis.com>
  * @copyright   Copyright (c) 2013 - 2022, Alex Tselegidis
  * @license     https://opensource.org/licenses/GPL-3.0 - GPLv3
- * @link        https://easyappointments.org
+ * @link        https://groomerflow.app
  * @support     Easy!Appointments v1.x.x
  * ---------------------------------------------------------------------------- */
 
 // Config
 
-define('FILES_JSON_URL', 'https://cdn.easyappointments.org/patch/files.json');
+define('FILES_JSON_URL', 'https://cdn.groomerflow.app/patch/files.json');
 
 // Setup
 

@@ -1,13 +1,13 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed');
 
 /* ----------------------------------------------------------------------------
- * Easy!Appointments - Online Appointment Scheduler
+ * GroomerFlow - Grooming Salon Scheduler
  *
  * @package     EasyAppointments
  * @author      A.Tselegidis <alextselegidis@gmail.com>
  * @copyright   Copyright (c) Alex Tselegidis
  * @license     https://opensource.org/licenses/GPL-3.0 - GPLv3
- * @link        https://easyappointments.org
+ * @link        https://groomerflow.app
  * @since       v1.3.2
  * ---------------------------------------------------------------------------- */
 
@@ -48,7 +48,7 @@ class Console extends EA_Controller
     /**
      * Perform a console installation.
      *
-     * Use this method to install Easy!Appointments directly from the terminal.
+     * Use this method to install GroomerFlow directly from the terminal.
      *
      * Usage:
      *
@@ -63,14 +63,14 @@ class Console extends EA_Controller
         $password = $this->instance->seed();
 
         response(
-            PHP_EOL . '⇾ Installation completed, login with "administrator" / "' . $password . '".' . PHP_EOL . PHP_EOL,
+            PHP_EOL . '⇾ GroomerFlow installed. Login with "administrator" / "' . $password . '".' . PHP_EOL . PHP_EOL,
         );
     }
 
     /**
      * Migrate the database to the latest state.
      *
-     * Use this method to upgrade an Easy!Appointments instance to the latest database state.
+     * Use this method to upgrade a GroomerFlow instance to the latest database state.
      *
      * Notice:
      *
@@ -108,7 +108,7 @@ class Console extends EA_Controller
     /**
      * Create a database backup file.
      *
-     * Use this method to back up your Easy!Appointments data.
+     * Use this method to back up your GroomerFlow data.
      *
      * Usage:
      *
@@ -126,7 +126,7 @@ class Console extends EA_Controller
     /**
      * Trigger the synchronization of all provider calendars with Google Calendar.
      *
-     * Use this method in a cronjob to automatically sync events between Easy!Appointments and Google Calendar.
+     * Use this method in a cronjob to automatically sync events between GroomerFlow and Google Calendar.
      *
      * Notice:
      *
@@ -168,7 +168,7 @@ class Console extends EA_Controller
     {
         $help = [
             '',
-            'Easy!Appointments ' . config('version'),
+            'GroomerFlow ' . config('version'),
             '',
             'Usage:',
             '',

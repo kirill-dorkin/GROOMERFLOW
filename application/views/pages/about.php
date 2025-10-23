@@ -6,13 +6,13 @@
     <div id="about" class="col-lg-8 offset-lg-2">
 
         <div class="text-center my-5">
-            <img src="<?= base_url('assets/img/logo.png') ?>" alt="Easy!Appointments Logo" class="mb-5">
+            <img src="<?= base_url('assets/img/logo.png') ?>" alt="GroomerFlow Logo" class="mb-5">
 
             <h3>
-                Easy!Appointments
+                GroomerFlow
             </h3>
             <h6 class="text-primary">
-                Online Appointment Scheduler
+                Scheduling built for modern grooming salons
             </h6>
         </div>
 
@@ -43,47 +43,16 @@
 
         <div class="row mb-5">
             <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://easyappointments.org" target="_blank">
+                <a class="btn btn-outline-secondary d-block" href="<?= base_url('README.md') ?>" target="_blank">
                     <i class="fas fa-external-link-alt me-2"></i>
-                    <?= lang('official_website') ?>
+                    Product Guide
                 </a>
             </div>
 
             <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block"
-                   href="https://groups.google.com/forum/#!forum/easy-appointments" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    <?= lang('support_group') ?>
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block"
-                   href="https://github.com/alextselegidis/easyappointments/issues" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    <?= lang('project_issues') ?>
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://facebook.com/easyappts" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    Facebook
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://x.com/easyappts" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    X.com
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://easyappointments.org/get-a-free-quote"
-                   target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    Customize E!A
+                <a class="btn btn-outline-secondary d-block" href="mailto:support@groomerflow.app">
+                    <i class="fas fa-envelope me-2"></i>
+                    support@groomerflow.app
                 </a>
             </div>
         </div>

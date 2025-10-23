@@ -6,20 +6,10 @@
  */
 ?>
 <div id="footer" class="d-lg-flex justify-content-lg-start align-items-lg-center p-2 text-center text-lg-left mt-auto">
-    <div class="mb-3 me-lg-5 mb-lg-0">
-        <img class="me-1" src="<?= base_url('assets/img/logo-16x16.png') ?>" alt="Easy!Appointments Logo">
-
-        <a href="https://easyappointments.org">Easy!Appointments</a>
-
-        <span>v<?= config('version') ?></span>
-    </div>
-
-    <div class="mb-3 me-lg-5 mb-lg-0">
-        <img class="me-1" src="<?= base_url('assets/img/alextselegidis-logo-16x16.png') ?>" alt="Alex Tselegidis Logo">
-
-        <a href="https://alextselegidis.com">Alex Tselegidis</a>
-
-        &copy; <?= date('Y') ?> - Software Development
+    <div class="mb-3 me-lg-5 mb-lg-0 d-flex align-items-center justify-content-center justify-content-lg-start">
+        <img class="me-2" src="<?= base_url('assets/img/groomerflow-icon-16.png') ?>" alt="GroomerFlow Logo">
+        <span class="fw-semibold">GroomerFlow</span>
+        <span class="ms-2">v<?= config('version') ?></span>
     </div>
 
     <div class="mb-3 me-lg-5 mb-lg-0">
@@ -48,5 +38,4 @@
         </strong>
     </div>
 </div>
-
 

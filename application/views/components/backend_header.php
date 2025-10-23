@@ -5,13 +5,14 @@
  * @var string $active_menu
  * @var string $company_logo
  */
+$company_logo_url = setting('company_logo') ?: base_url('assets/img/logo.png');
 ?>
 
 <nav id="header" class="navbar navbar-expand-md navbar-dark">
     <div id="header-logo" class="navbar-brand">
-        <img src="<?= base_url('assets/img/logo.png') ?>" alt="logo">
-        <h6>EASY!APPOINTMENTS</h6>
-        <small>Online Appointment Scheduler</small>
+        <img src="<?= $company_logo_url ?>" alt="GroomerFlow Logo">
+        <h6>GROOMERFLOW</h6>
+        <small>Salon scheduling console</small>
     </div>
 
     <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#header-menu">
